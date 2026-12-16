@@ -83,8 +83,6 @@ Only the three required fields affect the score. For the example above, the pack
 - **Validation:** The parser skips and counts invalid rows, including negative or nonfinite measurements. It rejects known label columns in operational input.
 - **Scope:** Convert raw packet captures and unstructured logs into flow summaries before scanning. The application does not capture live packets or block connections.
 
-Examples: [Standard CSV](sample_data/generic_traffic.csv) · [Custom tab-separated log](sample_data/vendor_traffic.txt)
-
 ## Dataset
 
 **[CIC-IDS-2017 — official dataset information and download](https://www.unb.ca/cic/datasets/ids-2017.html)**
@@ -99,7 +97,7 @@ SENTINEL-NIDS uses the **labeled flow CSV files** for model fitting, threshold s
 2. Check that the files contain `Flow Duration`, `Flow Packets/s`, `Flow Bytes/s` and `Label`. The parser trims spaces in column headings.
 3. Place the ZIP containing the eight weekday CSVs at `dataset/CICIDS2017/CICIDS2017.zip`. Alternatively, extract the CSVs into `dataset/CICIDS2017/`. The application prefers a recognized ZIP over loose CSVs.
 
-The local distribution may already contain the archive. Git ignores the raw dataset. The repository includes the [trained model](src/main/resources/model/nids-model.properties) so ordinary scans work without the archive.
+The local distribution may already contain the archive. Git ignores the raw dataset. The repository includes the trained model so ordinary scans work without the archive.
 
 **Dataset citation:** Iman Sharafaldin, Arash Habibi Lashkari, and Ali A. Ghorbani. 2018. [Toward Generating a New Intrusion Detection Dataset and Intrusion Traffic Characterization](https://doi.org/10.5220/0006639801080116). In *Proceedings of the 4th International Conference on Information Systems Security and Privacy (ICISSP)*, 108–116.
 
@@ -122,7 +120,7 @@ java -Xmx512m -cp target/classes org.sentinelhitl.ModelTrainer \
   target/training-report.txt
 ```
 
-Compare the results with the [release training report](docs/FULL_DATASET_TRAINING.txt). Each run generates a new model ID. Compare the numerical parameters, threshold and confusion counts. Copy any results you want to keep before rebuilding, since the build script clears `target/`.
+Compare the results with the release training report. Each run generates a new model ID. Compare the numerical parameters, threshold and confusion counts. Copy any results you want to keep before rebuilding, since the build script clears `target/`.
 
 ### How scoring works
 
@@ -190,5 +188,3 @@ The four test suites cover account and audit behavior, independent analyst revie
 - Protect the state directory with operating-system permissions. It contains password verifiers, incident details, analyst decisions and audit records. Only one running application can hold its session lock at a time.
 - Keep account files, real traffic logs, exports and raw training archives out of version control. Check staged files before publishing.
 - The hash chain helps detect changes to audit entries. Protect backups separately because anyone with full write access could replace the entire chain.
-
-[Architecture](docs/ARCHITECTURE.md) · [Dataset guide](docs/CICIDS2017_GUIDE.md) · [Demo guide](docs/DEMO_GUIDE.md) · [Test results](docs/TEST_RESULTS.md) · [Security](SECURITY.md) · [Changelog](CHANGELOG.md)
