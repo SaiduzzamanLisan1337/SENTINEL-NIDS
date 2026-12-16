@@ -1,0 +1,37 @@
+# Builds and IDEs
+/target/
+/out/
+*.class
+*.jar
+*.log
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Runtime state, temporary files and private local records
+/data/*
+!/data/.gitkeep
+/demo-data/
+/my-demo-data/
+*.tmp
+.env
+.env.*
+*.key
+*.pem
+secrets/
+
+# Full optional benchmark dataset (not needed for build/demo)
+/dataset/*
+!/dataset/README.md
+!/dataset/CICIDS2017/
+/dataset/CICIDS2017/*
+!/dataset/CICIDS2017/.gitkeep
+
+# Local report exports and data archives
+/exports/
+/reports/
+*.zip
+
+/demo-state/

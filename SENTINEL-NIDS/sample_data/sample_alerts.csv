@@ -1,0 +1,9 @@
+alert_id,organization,source_ip,destination_ip,attack_type,score,severity,description
+ALT-0001,Org-A,192.168.1.10,192.168.1.20,Port Scan,0.92,8,Repeated connection attempts to multiple destination ports
+ALT-0002,Org-A,10.0.0.15,10.0.0.25,Brute Force,0.68,7,Repeated authentication failures
+ALT-0003,Org-B,172.16.0.5,172.16.0.12,Normal Traffic,0.12,1,Expected low-volume application traffic
+ALT-0004,Org-C,192.168.1.50,192.168.1.10,DDoS,0.54,10,Critical severity demonstration case with moderate score
+ALT-0005,Org-B,10.10.4.8,10.10.4.9,Suspicious Data Transfer,0.77,6,Unusual outbound transfer volume
+ALT-0006,Org-C,192.0.2.44,198.51.100.8,Malware Callback,0.88,9,Repeated connection to a known simulated indicator
+ALT-0007,Org-A,203.0.113.10,203.0.113.20,Unusual DNS,0.43,3,Unusual DNS request pattern
+ALT-0008,Org-B,198.51.100.21,198.51.100.22,Credential Abuse,0.61,5,Several failed logins followed by a successful login

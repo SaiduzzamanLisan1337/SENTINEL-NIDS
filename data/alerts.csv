@@ -1,0 +1,1 @@
+alert_id,organization,source_ip,destination_ip,attack_type,score,severity,description,risk,status,assigned_analyst,dataset_label

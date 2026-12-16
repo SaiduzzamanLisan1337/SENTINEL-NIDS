@@ -1,0 +1,3 @@
+user_id,username,role,salt_hex,password_hash_hex,recovery_salt_hex,recovery_hash_hex
+"USR-9A2AB497","M25W7553","ADMIN","2ebe12cf3f709a36adc794b814f8b3fe","afe86985994b0c85c1ae7d5f97c6009d2283938c0fef0f1533b081e58edc4b28","2c6ac12f96e85741e354207b566fe062","c755bfd8da3b08d17250ea7bf54329e036d1ec7b7d85f79c11635e03e833a8aa"
+"USR-CD95F9F1","matej","ANALYST","a40a5e7b4160b0dc8f5415339fbf3998","ae5dfff4299689c1d6a439740af9462fafb70b10b4f7f7fbbf1a454a90fc29d7","b3e00c8b673aa887261768cc441ca382","c1667629aa82b554aef3cb8905e151888ec4c7d6855afbbc14f4985ac6001688"

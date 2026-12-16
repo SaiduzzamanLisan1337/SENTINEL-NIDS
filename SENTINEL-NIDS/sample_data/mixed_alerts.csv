@@ -1,0 +1,7 @@
+alert_id,organization,source_ip,destination_ip,attack_type,score,severity,description
+ALT-9901,Demo,192.0.2.1,192.0.2.2,Unusual DNS,0.50,5,"Valid, quoted description"
+ALT-9901,Demo,192.0.2.1,192.0.2.2,Unusual DNS,0.50,5,Duplicate
+ALT-9902,Demo,999.0.2.1,192.0.2.2,Test,0.50,5,Invalid IPv4
+ALT-9903,Demo,192.0.2.1,192.0.2.2,Test,NaN,5,Invalid score
+ALT-9904,Demo,192.0.2.1,192.0.2.2,Test,0.50,15,Invalid severity
+ALT-9905,Demo,192.0.2.1,192.0.2.2,Test,0.50,5,"Unclosed quote

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.sentinelhitl</groupId>
+  <artifactId>sentinel-nids</artifactId>
+  <version>4.1.0</version>
+  <name>SENTINEL-NIDS</name>
+  <description>General-purpose console NIDS with statistical training and SOC adjudication</description>
+  <build>
+    <plugins>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-compiler-plugin</artifactId>
+        <version>3.13.0</version>
+        <configuration><release>17</release></configuration>
+      </plugin>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-jar-plugin</artifactId>
+        <version>3.4.2</version>
+        <configuration><archive><manifest><mainClass>org.sentinelhitl.MainApp</mainClass></manifest></archive></configuration>
+      </plugin>
+      <plugin>
+        <groupId>org.codehaus.mojo</groupId><artifactId>exec-maven-plugin</artifactId><version>3.5.0</version>
+        <configuration><skip>${skipTests}</skip></configuration>
+        <executions>
+          <execution><id>SentinelSmokeTest</id><phase>test</phase><goals><goal>java</goal></goals>
+            <configuration><mainClass>org.sentinelhitl.SentinelSmokeTest</mainClass><classpathScope>test</classpathScope></configuration>
+          </execution>
+          <execution><id>ProposalWorkflowTest</id><phase>test</phase><goals><goal>java</goal></goals>
+            <configuration><mainClass>org.sentinelhitl.ProposalWorkflowTest</mainClass><classpathScope>test</classpathScope></configuration>
+          </execution>
+          <execution><id>TrafficAnalysisTest</id><phase>test</phase><goals><goal>java</goal></goals>
+            <configuration><mainClass>org.sentinelhitl.TrafficAnalysisTest</mainClass><classpathScope>test</classpathScope></configuration>
+          </execution>
+          <execution><id>NidsWorkflowTest</id><phase>test</phase><goals><goal>java</goal></goals>
+            <configuration><mainClass>org.sentinelhitl.NidsWorkflowTest</mainClass><classpathScope>test</classpathScope></configuration>
+          </execution>
+        </executions>
+      </plugin>
+    </plugins>
+  </build>
+  <properties>
+    <maven.compiler.release>17</maven.compiler.release>
+    <skipTests>false</skipTests>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+  </properties>
+</project>

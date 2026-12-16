@@ -1,0 +1,3 @@
+from	to	sport	dport	proto	elapsed_ms	pps	bps
+192.0.2.10	198.51.100.20	51000	443	TCP	500	5	20
+192.0.2.11	198.51.100.30	51001	53	UDP	300	2000	120000

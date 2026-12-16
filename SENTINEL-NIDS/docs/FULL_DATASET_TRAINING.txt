@@ -1,0 +1,18 @@
+model_id=b7917351-164c-4044-a3aa-a675118e47ca
+algorithm=Gaussian Naive Bayes (log1p)
+split=70/15/15 deterministic feature-group hash; duplicate triples remain in same partition; not temporal/external validation
+files=8
+valid=2827761
+invalid=2982
+train_benign=1604277
+train_attack=397939
+threshold=0.274
+calibration=TP=35517 FP=63846 FN=36870 TN=261559 | precision=0.357447 recall=0.490654 F1=0.413590 FPR=0.196205 balanced_accuracy=0.647225
+test=TP=39153 FP=64699 FN=47077 TN=276824 | precision=0.377008 recall=0.454053 F1=0.411959 FPR=0.189443 balanced_accuracy=0.632305
+Scores are model posteriors, not empirically calibrated probabilities. Results are dataset-specific.
+source=CICIDS2017.zip (newly supplied eight-file archive)
+source_sha256=51c868a526d3ad493ca0cdd6630d9cb608b6818c19a5bb883c017bf3ad48b666
+training_runtime=OpenJDK 21, compiled with --release 17; -Xmx512m
+elapsed_seconds=26.96
+max_rss_kb=129404
+reproduction=All numeric model parameters, threshold, and confusion counts match v4.0.0; new model UUID.

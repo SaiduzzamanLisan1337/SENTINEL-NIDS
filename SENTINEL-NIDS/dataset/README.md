@@ -1,0 +1,3 @@
+# Optional training data
+
+Recommended: place `CICIDS2017.zip` in `CICIDS2017/`. The local release already includes that ZIP. The lightweight release has an empty folder ready for the archive. Do not unzip it unless desired: the trainer can stream the eight CSVs directly. Legacy `MachineLearningCSV.zip`, extracted CSVs in `CICIDS2017/`, and CSVs directly here are also supported. Log in as administrator, choose 17, press Enter to accept the detected training source, then type TRAIN. No training starts automatically. All raw dataset files are ignored by Git. Runtime inference uses only learned parameters, never training rows.

@@ -1,0 +1,5 @@
+Source IP,Destination IP,Source Port,Destination Port,Protocol,Flow Duration,Flow Packets/s,Flow Bytes/s,Label
+192.0.2.1,192.0.2.2,1234,80,6,1000,5,10,BENIGN
+192.0.2.1,192.0.2.2,1234,81,6,1000,5,10,PortScan
+192.0.2.3,192.0.2.2,4321,80,6,1000,20000,20000000,DDoS
+192.0.2.4,192.0.2.2,2345,80,6,1000,1,10,BENIGN
