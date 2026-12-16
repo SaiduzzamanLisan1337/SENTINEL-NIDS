@@ -2,7 +2,7 @@
 
 **Offline network intrusion detection and analyst review in Java**
 
-**[Object Oriented Programming](https://king-lms.kcg.edu/ultra/courses/_13471_1/outline) · Final Project**
+**Object Oriented Programming · Final Project**
 
 | Student | Details |
 | --- | --- |
